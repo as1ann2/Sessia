@@ -1,0 +1,6 @@
+@WebSessia_HostAddress = http://localhost:5124
+
+GET {{WebSessia_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
